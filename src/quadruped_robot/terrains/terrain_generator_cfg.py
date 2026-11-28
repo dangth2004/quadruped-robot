@@ -12,5 +12,5 @@ EARTHQUAKE_TERRAINS_CFG = TerrainGeneratorCfg(
     vertical_scale=0.005,
     slope_threshold=0.75,
     use_cache=True,  # sinh một lần, các lần train sau load lại
-    sub_terrains={"earthquake_rubble": MeshEarthquakeDebrisTerrainCfg(proportion=0.5)},
+    sub_terrains={"earthquake_rubble": MeshEarthquakeDebrisTerrainCfg(proportion=0.8)},
 )

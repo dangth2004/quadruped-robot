@@ -40,5 +40,5 @@ class MeshEarthquakeDebrisTerrainCfg(SubTerrainBaseCfg):
     num_rubble_range: tuple[int, int] = (50, 100)
     """Số lượng viên gạch/đá vụn rải rác."""
 
-    platform_width: float = 1.0
+    platform_width: float = 1.5
     """Kích thước vùng phẳng an toàn ở tâm để spawn robot (mét)."""
